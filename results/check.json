@@ -1,0 +1,44 @@
+{
+  "Базовый": {
+    "mass_error_t": 0.0,
+    "negative_t": 0.0,
+    "over_stock_t": 0.0,
+    "max_spec_violation_kg": 0.0,
+    "content_kg": {
+      "Si": 8462.796431062081,
+      "Mg": 480.0,
+      "Fe": 750.0,
+      "Mn": 320.0
+    },
+    "cost_k_rub": 15462.10330605125,
+    "objective_error_k_rub": 0.0
+  },
+  "Дефицитный": {
+    "mass_error_t": 1.4210854715202004e-14,
+    "negative_t": 0.0,
+    "over_stock_t": 0.0,
+    "max_spec_violation_kg": 1.1368683772161603e-13,
+    "content_kg": {
+      "Si": 8686.616498477553,
+      "Mg": 479.99999999999994,
+      "Fe": 750.0000000000001,
+      "Mn": 320.00000000000006
+    },
+    "cost_k_rub": 15566.534707853294,
+    "objective_error_k_rub": 0.0
+  },
+  "Стрессовый": {
+    "mass_error_t": 0.0,
+    "negative_t": 0.0,
+    "over_stock_t": 0.0,
+    "max_spec_violation_kg": 5.684341886080802e-14,
+    "content_kg": {
+      "Si": 10319.674413969713,
+      "Mg": 479.99999999999994,
+      "Fe": 439.99999999999994,
+      "Mn": 319.99999999999994
+    },
+    "cost_k_rub": 17089.80731190933,
+    "objective_error_k_rub": 0.0
+  }
+}
